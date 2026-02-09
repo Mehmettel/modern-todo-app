@@ -1,0 +1,38 @@
+# Veritabanları
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Build / dağıtım
+build/
+dist/
+*.egg-info/
+*.egg
+*.spec
+
+# IDE / editör
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
